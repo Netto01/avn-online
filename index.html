@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Araújo Neto &amp; Resplandes — Avaliação Neuropsicológica e Psicológica Online</title>
+  <meta name="description" content="Avaliação Neuropsicológica e Psicológica 100% online para adolescentes, jovens adultos e adultos. Investigação de TDAH, TEA, funcionamento cognitivo e saúde mental com rigor técnico e acolhimento.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Floating Hanzo Pill Navbar -->
+  <header class="hz-nav-wrap" id="top">
+    <nav class="hz-nav" aria-label="Navegação principal">
+      <a href="#top" class="hz-brand">
+        <span class="hz-brand-dot" aria-hidden="true"></span>
+        <span>Araújo Neto <em>&amp;</em> Resplandes</span>
+      </a>
+
+      <div class="hz-nav-links" id="navLinks">
+        <a href="#avaliacoes" class="hz-pill">Avaliações</a>
+        <a href="#para-quem" class="hz-pill">Para quem é</a>
+        <a href="#como-funciona" class="hz-pill">Como funciona</a>
+        <a href="#profissionais" class="hz-pill">Profissionais</a>
+        <a href="#faq" class="hz-pill">FAQ</a>
+      </div>
+
+      <div class="hz-nav-actions">
+        <a href="#agendar" class="hz-btn hz-btn-dark js-booking-link">
+          <span>Agendar</span>
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <button class="hz-menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="hz-mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#avaliacoes" class="hz-mobile-link">Avaliações</a>
+      <a href="#para-quem" class="hz-mobile-link">Para quem é</a>
+      <a href="#como-funciona" class="hz-mobile-link">Como funciona</a>
+      <a href="#profissionais" class="hz-mobile-link">Profissionais</a>
+      <a href="#faq" class="hz-mobile-link">FAQ</a>
+      <a href="#agendar" class="hz-btn hz-btn-accent js-booking-link">Agendar avaliação online</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hz-hero">
+      <div class="hz-container hz-hero-grid">
+        <div class="hz-hero-copy">
+          <div class="hz-status-chip">
+            <span class="hz-pulse-dot" aria-hidden="true"></span>
+            <span>Atendimento 100% Online • Brasil</span>
+          </div>
+
+          <h1 class="hz-display">
+            Clareza clínica sobre o seu funcionamento <em>cognitivo e emocional.</em>
+          </h1>
+
+          <p class="hz-lede">
+            Avaliação Neuropsicológica e Psicológica conduzida por psicólogos com formação especializada, unindo rigor científico, escuta ética e devolutiva prática para adolescentes, jovens adultos e adultos.
+          </p>
+
+          <div class="hz-hero-ctas">
+            <a href="#agendar" class="hz-btn hz-btn-dark hz-btn-lg js-booking-link">
+              <span>Agendar avaliação</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#como-funciona" class="hz-btn hz-btn-ghost hz-btn-lg">
+              <span>Ver como funciona</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hz-glass-panel hz-hero-card" aria-label="Vídeo de apresentação e pilares do atendimento">
+          <div class="hz-glass-header">
+            <span class="hz-mono-label">Apresentação</span>
+            <span class="hz-serif-tag">Conheça nossa abordagem</span>
+          </div>
+
+          <!-- Espaço reservado para o vídeo de apresentação (configure VIDEO_URL em script.js ou substitua pelo seu <video>/<iframe>) -->
+          <div class="hz-video-frame" id="introVideoFrame">
+            <div class="hz-video-placeholder">
+              <div class="hz-video-play" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5.14v14l11-7-11-7z"/>
+                </svg>
+              </div>
+              <span class="hz-video-title">Vídeo de apresentação</span>
+              <span class="hz-video-sub">Adicione seu vídeo em <code>script.js</code></span>
+            </div>
+          </div>
+
+          <ul class="hz-pillar-list hz-pillar-compact">
+            <li>
+              <span class="hz-pillar-num">01</span>
+              <div>
+                <strong>Instrumentos Padronizados</strong>
+                <p>Escalas, entrevistas estruturadas e testes aprovados para aplicação remota.</p>
+              </div>
+            </li>
+            <li>
+              <span class="hz-pillar-num">02</span>
+              <div>
+                <strong>Olhar Integrado</strong>
+                <p>Investigação conjunta de aspectos cognitivos, emocionais e comportamentais.</p>
+              </div>
+            </li>
+            <li>
+              <span class="hz-pillar-num">03</span>
+              <div>
+                <strong>Laudo &amp; Devolutiva</strong>
+                <p>Documento técnico fundamentado com orientações claras para seu cotidiano.</p>
+              </div>
+            </li>
+            <li>
+              <span class="hz-pillar-num">04</span>
+              <div>
+                <strong>Sigilo &amp; Ética (CFP)</strong>
+                <p>Condução alinhada às diretrizes do Conselho Federal de Psicologia.</p>
+              </div>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 01: Avaliações -->
+    <section class="hz-section" id="avaliacoes">
+      <div class="hz-container">
+        <div class="hz-section-head">
+          <h2 class="hz-h2"><em>01</em>Avaliações</h2>
+          <p class="hz-section-desc">
+            Entenda a diferença entre as duas modalidades e como cada uma contribui para responder às suas dúvidas clínicas.
+          </p>
+        </div>
+
+        <div class="hz-two-col">
+          <article class="hz-card hz-card-light">
+            <div class="hz-card-top">
+              <span class="hz-mono-badge">Mapeamento Cognitivo</span>
+              <span class="hz-card-index">A</span>
+            </div>
+            <h3>Avaliação Neuropsicológica</h3>
+            <p class="hz-card-text">
+              Investiga de forma detalhada como o cérebro processa informações no dia a dia — analisando atenção, memória, funções executivas, raciocínio e linguagem.
+            </p>
+            <ul class="hz-check-list">
+              <li>Investigação de hipóteses como TDAH e TEA</li>
+              <li>Mapeamento de forças e dificuldades cognitivas</li>
+              <li>Apoio diagnóstico para psiquiatria e neurologia</li>
+              <li>Direcionamento de estratégias acadêmicas e laborais</li>
+            </ul>
+          </article>
+
+          <article class="hz-card hz-card-dark">
+            <div class="hz-card-top">
+              <span class="hz-mono-badge hz-mono-badge-dark">Dinâmica Emocional</span>
+              <span class="hz-card-index">B</span>
+            </div>
+            <h3>Avaliação Psicológica</h3>
+            <p class="hz-card-text">
+              Analisa o funcionamento emocional, traços de personalidade, humor, estresse e padrões relacionais por meio de entrevistas clínicas e instrumentos validados.
+            </p>
+            <ul class="hz-check-list">
+              <li>Compreensão de quadros de ansiedade e depressão</li>
+              <li>Análise de esgotamento emocional e sofrimento psíquico</li>
+              <li>Elaboração de pareceres e documentos psicológicos</li>
+              <li>Indicação fundamentada de acompanhamento terapêutico</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02: Para quem é -->
+    <section class="hz-section" id="para-quem">
+      <div class="hz-container">
+        <div class="hz-section-head">
+          <h2 class="hz-h2"><em>02</em>Para quem é</h2>
+          <p class="hz-section-desc">
+            Nosso atendimento online é estruturado especificamente para as demandas de adolescentes, jovens adultos e adultos.
+          </p>
+        </div>
+
+        <div class="hz-two-col">
+          <article class="hz-audience-card">
+            <div class="hz-audience-meta">
+              <span class="hz-serif-label">Público 01</span>
+              <span class="hz-mono-tag">18+ anos</span>
+            </div>
+            <h3>Adultos</h3>
+            <p>
+              Para quem convive há anos com dúvidas sobre seu modo de funcionar e busca respostas técnicas, sem achismos.
+            </p>
+            <div class="hz-tag-cloud">
+              <span>Suspeita de TDAH</span>
+              <span>Investigação de TEA</span>
+              <span>Desorganização e procrastinação</span>
+              <span>Ansiedade e humor</span>
+              <span>Esgotamento emocional</span>
+              <span>Memória e foco no trabalho</span>
+            </div>
+          </article>
+
+          <article class="hz-audience-card">
+            <div class="hz-audience-meta">
+              <span class="hz-serif-label">Público 02</span>
+              <span class="hz-mono-tag">12 a 24 anos</span>
+            </div>
+            <h3>Adolescentes e Jovens Adultos</h3>
+            <p>
+              Para estudantes e jovens em transição acadêmica ou profissional que enfrentam barreiras de atenção, aprendizagem ou regulação emocional.
+            </p>
+            <div class="hz-tag-cloud">
+              <span>Dificuldades acadêmicas</span>
+              <span>Atenção e concentração</span>
+              <span>Rotina de estudos</span>
+              <span>Adaptação universitária</span>
+              <span>Orientação de carreira</span>
+              <span>Regulação emocional</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="hz-signal-strip">
+          <div class="hz-signal-item">
+            <strong>Sem encaminhamento prévio?</strong>
+            <p>Você pode iniciar a avaliação por demanda própria ou por indicação de psiquiatra, neurologista ou psicoterapeuta.</p>
+          </div>
+          <div class="hz-signal-item">
+            <strong>Atendimento remoto seguro</strong>
+            <p>Sessões por videochamada criptografada, com orientações prévias simples sobre ambiente, conexão e privacidade.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03: Como funciona -->
+    <section class="hz-section" id="como-funciona">
+      <div class="hz-container">
+        <div class="hz-section-head">
+          <h2 class="hz-h2"><em>03</em>Como funciona</h2>
+          <p class="hz-section-desc">
+            Um processo organizado em quatro etapas transparentes, do primeiro contato à entrega do laudo.
+          </p>
+        </div>
+
+        <div class="hz-steps-grid">
+          <article class="hz-step-card">
+            <span class="hz-step-num">01</span>
+            <h3>Entrevista Inicial</h3>
+            <p>
+              Encontro de anamnese para ouvir sua história, compreender as queixas principais e definir os objetivos da avaliação.
+            </p>
+          </article>
+
+          <article class="hz-step-card">
+            <span class="hz-step-num">02</span>
+            <h3>Sessões de Aplicação</h3>
+            <p>
+              Encontros online estruturados com entrevistas clínicas, escalas e testes padronizados autorizados para uso remoto.
+            </p>
+          </article>
+
+          <article class="hz-step-card">
+            <span class="hz-step-num">03</span>
+            <h3>Análise Técnica</h3>
+            <p>
+              Correção rigorosa dos instrumentos, integração entre dados quantitativos e observação clínica e redação do documento.
+            </p>
+          </article>
+
+          <article class="hz-step-card">
+            <span class="hz-step-num">04</span>
+            <h3>Devolutiva e Laudo</h3>
+            <p>
+              Sessão dedicada a explicar cada resultado em linguagem acessível, com entrega do laudo e recomendações práticas.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04: Profissionais -->
+    <section class="hz-section" id="profissionais">
+      <div class="hz-container">
+        <div class="hz-section-head">
+          <h2 class="hz-h2"><em>04</em>Profissionais</h2>
+          <p class="hz-section-desc">
+            Avaliações conduzidas com rigor metodológico, atualização científica contínua e escuta humana.
+          </p>
+        </div>
+
+        <div class="hz-two-col">
+          <!-- Arlindo Neto -->
+          <article class="hz-profile-card">
+            <div class="hz-profile-header">
+              <img src="assets/arlindo.jpg" alt="Foto de Arlindo Gonçalves de Araújo Neto" class="hz-profile-photo" loading="lazy">
+              <div class="hz-profile-title">
+                <span class="hz-mono-badge">CRP 23/003158</span>
+                <h3>Arlindo Gonçalves de Araújo Neto</h3>
+                <p class="hz-profile-role">Psicólogo • Especializando em Neuropsicologia</p>
+              </div>
+            </div>
+
+            <p class="hz-profile-bio">
+              Graduado em Psicologia pela ULBRA Palmas (2024), especializando em Neuropsicologia: Avaliação e Reabilitação Neuropsicológica (Primum Faculdade) e mestrando em Desenvolvimento Regional na UFT (bolsista CAPES). Atuou em avaliação psicológica e neuropsicológica, aplicação de testes e elaboração de laudos em clínicas especializadas e no Grupo de Gestão Multidisciplinar do Tribunal de Justiça do Tocantins (TJTO).
+            </p>
+
+            <ul class="hz-cred-list">
+              <li>Professor colaborador da Liga Acadêmica de Psicologia e Saúde Mental (LAPSI)</li>
+              <li>Ex-monitor e estagiário de docência em Avaliação Neuropsicológica</li>
+              <li>Comissão organizadora do III Simpósio Tocantinense de Avaliação Psicológica</li>
+            </ul>
+          </article>
+
+          <!-- Gabriel Resplandes -->
+          <article class="hz-profile-card">
+            <div class="hz-profile-header">
+              <img src="assets/gabriel.jpg" alt="Foto de Gabriel Farias Resplandes" class="hz-profile-photo" loading="lazy">
+              <div class="hz-profile-title">
+                <span class="hz-mono-badge">Psicólogo • Neuropsicologia</span>
+                <h3>Gabriel Farias Resplandes</h3>
+                <p class="hz-profile-role">Psicólogo • Especializando em Neuropsicologia</p>
+              </div>
+            </div>
+
+            <p class="hz-profile-bio">
+              Graduado em Psicologia pelo CEULP/ULBRA (2026) e especializando em Neuropsicologia pelo Instituto de Pós-Graduação e Graduação (IPOG, 648h). Atua com ênfase em Saúde Mental, processos de esgotamento emocional e intervenções grupais, integrando prática clínica e pesquisa acadêmica.
+            </p>
+
+            <ul class="hz-cred-list">
+              <li>Coautor do capítulo “ESSÊNCIA: florescendo com autocompaixão” (Editora CRV, 2026)</li>
+              <li>Pesquisa em autocompaixão, mindfulness e práticas de cuidado em saúde mental</li>
+              <li>Organizador de eventos científicos voltados à Avaliação Psicológica (CAOS)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05: FAQ -->
+    <section class="hz-section" id="faq">
+      <div class="hz-container hz-faq-layout">
+        <div class="hz-faq-intro">
+          <h2 class="hz-h2"><em>05</em>Dúvidas</h2>
+          <p class="hz-section-desc">
+            Respostas diretas sobre como funciona a avaliação à distância, prazos e documentação.
+          </p>
+        </div>
+
+        <div class="hz-faq-list" id="faqList">
+          <div class="hz-faq-item">
+            <button class="hz-faq-trigger" type="button" aria-expanded="false">
+              <span>A avaliação psicológica e neuropsicológica online tem validade?</span>
+              <span class="hz-faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="hz-faq-panel" hidden>
+              <p>
+                Sim. O Conselho Federal de Psicologia (CFP) regulamenta o atendimento psicológico mediado por tecnologias da informação e comunicação, bem como o uso de instrumentos psicológicos informatizados e adaptados ao formato remoto que possuem parecer favorável no SATEPSI.
+              </p>
+            </div>
+          </div>
+
+          <div class="hz-faq-item">
+            <button class="hz-faq-trigger" type="button" aria-expanded="false">
+              <span>Quantas sessões são necessárias para concluir o processo?</span>
+              <span class="hz-faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="hz-faq-panel" hidden>
+              <p>
+                A quantidade de encontros varia conforme a complexidade da demanda e os instrumentos necessários, mas geralmente o processo completo envolve entre 4 e 7 sessões (incluindo entrevista inicial, aplicações e sessão devolutiva). O cronograma estimado é alinhado já na primeira conversa.
+              </p>
+            </div>
+          </div>
+
+          <div class="hz-faq-item">
+            <button class="hz-faq-trigger" type="button" aria-expanded="false">
+              <span>Vocês entregam laudo ao final da avaliação?</span>
+              <span class="hz-faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="hz-faq-panel" hidden>
+              <p>
+                Sim. Ao término do processo, realizamos a sessão devolutiva e entregamos o laudo psicológico ou neuropsicológico elaborado conforme as normas técnicas do CFP, contendo a síntese dos achados, hipóteses diagnósticas pertinentes e recomendações.
+              </p>
+            </div>
+          </div>
+
+          <div class="hz-faq-item">
+            <button class="hz-faq-trigger" type="button" aria-expanded="false">
+              <span>Preciso de encaminhamento médico para agendar?</span>
+              <span class="hz-faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="hz-faq-panel" hidden>
+              <p>
+                Não é obrigatório. Você pode procurar a avaliação por iniciativa própria para compreender melhor suas dificuldades ou potencialidades, ou trazer um encaminhamento de psiquiatra, neurologista, outro médico ou psicoterapeuta.
+              </p>
+            </div>
+          </div>
+
+          <div class="hz-faq-item">
+            <button class="hz-faq-trigger" type="button" aria-expanded="false">
+              <span>O que preciso para realizar as sessões online?</span>
+              <span class="hz-faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="hz-faq-panel" hidden>
+              <p>
+                Recomendamos um computador ou notebook com câmera e microfone (preferencialmente ao celular para melhor visualização de tarefas), conexão estável com a internet, fones de ouvido e um ambiente silencioso com privacidade durante os encontros.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="hz-section hz-cta-section" id="agendar">
+      <div class="hz-container">
+        <div class="hz-cta-box">
+          <div class="hz-status-chip hz-status-chip-dark">
+            <span class="hz-pulse-dot" aria-hidden="true"></span>
+            <span>Agenda Online Aberta</span>
+          </div>
+
+          <h2 class="hz-cta-title">
+            Dê o próximo passo com <em>embasamento clínico.</em>
+          </h2>
+          <p class="hz-cta-desc">
+            Agende sua entrevista inicial online para alinharmos sua demanda, prazos e formatos de avaliação.
+          </p>
+
+          <div class="hz-cta-actions">
+            <a href="#agendar" class="hz-btn hz-btn-white hz-btn-lg js-booking-link">
+              <span>Agendar entrevista inicial</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="hz-footer">
+    <div class="hz-container hz-footer-grid">
+      <div class="hz-footer-brand">
+        <strong>Araújo Neto <em>&amp;</em> Resplandes</strong>
+        <p>Avaliação Neuropsicológica e Psicológica Online</p>
+      </div>
+
+      <div class="hz-footer-ethics">
+        <p>
+          Serviços psicológicos prestados em conformidade com o Código de Ética Profissional do Psicólogo e as resoluções vigentes do Conselho Federal de Psicologia (CFP).
+        </p>
+      </div>
+
+      <div class="hz-footer-links">
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#para-quem">Para quem é</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#profissionais">Profissionais</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
